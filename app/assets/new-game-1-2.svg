@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Gold bars</title>
+  <defs>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#fff7bf"/>
+      <stop offset=".42" stop-color="#edab35"/>
+      <stop offset="1" stop-color="#895017"/>
+    </linearGradient>
+  </defs>
+<path d="m48 47 6-20h27l9 20-8 10H55Z" fill="url(#face)" stroke="#4b2818" stroke-width="4" stroke-linejoin="round"/>
+<path d="m18 88 9-29h29l10 29-8 12H24Z" fill="url(#face)" stroke="#4b2818" stroke-width="4" stroke-linejoin="round"/>
+<path d="m64 88 9-29h29l10 29-8 12H70Z" fill="url(#face)" stroke="#4b2818" stroke-width="4" stroke-linejoin="round"/>
+<path d="M50 46h36M21 87h42m4 0h42" stroke="#fff2a8" stroke-width="3"/>
+<path d="M57 33h19M31 65h19m27 0h19" stroke="#fffce6" stroke-width="3" stroke-linecap="round"/>
+</svg>

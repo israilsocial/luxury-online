@@ -1,0 +1,22 @@
+{
+  "cols": 3,
+  "rows": 5,
+  "rule": "links",
+  "names": [
+    "Cloud",
+    "Rain",
+    "Leaf",
+    "Bolt",
+    "Hail",
+    "Storm Bloom"
+  ],
+  "pays": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    12
+  ],
+  "instructions": "Match three identical symbols across any row. Each matching row pays separately."
+}

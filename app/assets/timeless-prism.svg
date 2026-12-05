@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="frame" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff0bd"/><stop offset=".42" stop-color="#a976ea"/><stop offset="1" stop-color="#fdb85f"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#efffff"/><stop offset=".32" stop-color="#57efee"/><stop offset=".65" stop-color="#985cf7"/><stop offset="1" stop-color="#ff9e7f"/>
+    </linearGradient>
+    <radialGradient id="well"><stop stop-color="#542a88"/><stop offset="1" stop-color="#160d31"/></radialGradient>
+  </defs>
+  <path d="M96 9 169 50v87l-73 44-73-44V50z" fill="url(#well)" stroke="#251137" stroke-width="9"/>
+  <path d="M96 9 169 50v87l-73 44-73-44V50z" fill="none" stroke="url(#frame)" stroke-width="5"/>
+  <path d="M96 25 145 58v50l-49 31-49-31V58z" fill="url(#glass)" stroke="#fff4ff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M96 25 111 69 145 58 121 94 145 108 96 139l-7-41-42 10 23-32-23-18 41 7z" fill="#26116d" opacity=".5"/>
+  <path d="m96 25 15 44-22 29-19-22zM111 69l34-11-24 36-32 4z" fill="#f5f8ff" opacity=".7"/>
+  <path d="M96 139 89 98 47 108M121 94l24 14M70 76l-23-18m98 0-34 11L96 25" fill="none" stroke="#fdf9ff" stroke-opacity=".7" stroke-width="2"/>
+  <path d="m41 50 5 10 11 4-11 4-5 11-4-11-11-4 11-4zm108 47 3 7 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#fff7d5"/>
+  <rect x="42" y="127" width="108" height="29" rx="9" fill="#21103b" stroke="#f6c985" stroke-width="2"/>
+  <text x="96" y="148" fill="#ffe6ab" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" letter-spacing="2">PRISM</text>
+</svg>

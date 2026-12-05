@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Blue diamond</title>
+  <defs>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#efffff"/>
+      <stop offset=".42" stop-color="#36cfff"/>
+      <stop offset="1" stop-color="#153398"/>
+    </linearGradient>
+  </defs>
+<path d="m13 47 21-23h60l21 23-51 60Z" fill="url(#face)" stroke="#152565" stroke-width="5" stroke-linejoin="round"/>
+<path d="m13 47 32 3-11-26Zm32 3 19-26 17 26Zm36 0 13-26 21 23Z" fill="#d8ffff"/>
+<path d="m13 47 32 3 19 57Zm68 3 34-3-51 60Z" fill="#248de5"/>
+<path d="m45 50 19 57 17-57Z" fill="#78deff"/>
+<path d="m15 47 30 3 19-25 17 25 32-3M34 25l11 25 19 54 17-54 13-25" fill="none" stroke="#e1ffff" stroke-width="2" stroke-linejoin="round"/>
+<path d="M24 17v14m-7-7h14" stroke="#e5feff" stroke-width="3" stroke-linecap="round"/>
+</svg>

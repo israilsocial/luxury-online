@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Spade</title>
+  <defs>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#f9ccff"/>
+      <stop offset=".42" stop-color="#8e39e8"/>
+      <stop offset="1" stop-color="#250867"/>
+    </linearGradient>
+  </defs>
+<path d="M64 13C53 30 26 42 21 62c-5 19 15 31 32 20l-8 24h38l-8-24c17 11 37-1 32-20-5-20-32-32-43-49Z" fill="url(#face)" stroke="#321557" stroke-width="7"/>
+<path d="M64 20c-9 16-34 27-39 45-5 15 12 22 24 14l10-8-9 30h28l-9-30 10 8c12 8 29 1 24-14-5-18-30-29-39-45Z" fill="none" stroke="#edb771" stroke-width="2.5"/>
+<path d="M39 60c5-9 15-15 22-24M33 69l1-3" fill="none" stroke="#fff2ff" stroke-opacity=".85" stroke-width="4" stroke-linecap="round"/>
+</svg>

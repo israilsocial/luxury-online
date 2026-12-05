@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="cut" x2=".85" y2="1"><stop stop-color="#fff0a3"/><stop offset=".55" stop-color="#d67918"/><stop offset="1" stop-color="#743013"/></linearGradient>
+    <linearGradient id="bezel" x2=".84" y2="1"><stop stop-color="#ffefac"/><stop offset=".45" stop-color="#aa6325"/><stop offset=".68" stop-color="#ffde8a"/><stop offset="1" stop-color="#80471b"/></linearGradient>
+  </defs>
+  <path d="M46 13h68l33 33v68l-33 33H46l-33-33V46z" fill="#743013" stroke="#210f28" stroke-width="7"/>
+  <path d="M46 13h68l33 33v68l-33 33H46l-33-33V46z" fill="url(#cut)" stroke="url(#bezel)" stroke-width="5"/>
+  <path d="m46 13 18 26-24 25-27-18zm68 0L97 39l23 25 27-18zm33 101-27-17-24 23 18 27zm-101 33 18-27-24-23-27 17z" fill="#fff0a3" opacity=".47"/>
+  <path d="M64 39h33l23 25v33l-24 23H64L40 97V64z" fill="#d67918" stroke="#fff0a3" stroke-opacity=".63" stroke-width="2"/>
+  <path d="m25 49 16-17 15-10m65 108 13-14" fill="none" stroke="#fff9df" stroke-width="2" stroke-linecap="round"/>
+  <text x="80" y="110" font-family="Georgia,serif" font-size="91" font-weight="bold" text-anchor="middle" fill="#743013" stroke="#743013" stroke-width="9" stroke-linejoin="round">A</text>
+  <text x="80" y="105" font-family="Georgia,serif" font-size="91" font-weight="bold" text-anchor="middle" fill="#fff4c6" stroke="#a8611c" stroke-width="1" paint-order="stroke">A</text>
+  <path d="m43 33 3 8 8 3-8 3-3 8-3-8-8-3 8-3zm84 68 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#fffceb"/>
+</svg>

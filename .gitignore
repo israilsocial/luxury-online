@@ -1,0 +1,8 @@
+.dart_tool/
+.flutter-plugins-dependencies
+.env*
+key.properties
+local.properties
+*.keystore
+*.jks
+*.pem

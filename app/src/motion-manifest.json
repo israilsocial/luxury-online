@@ -1,0 +1,68 @@
+{
+ "diamond-sweep": {
+  "frames": 24,
+  "size": 280,
+  "cols": 6,
+  "fps": 24,
+  "add": true,
+  "sheet": [
+   1680,
+   1120
+  ]
+ },
+ "prism-trigger": {
+  "frames": 34,
+  "size": 256,
+  "cols": 6,
+  "fps": 24,
+  "add": true,
+  "sheet": [
+   1536,
+   1536
+  ]
+ },
+ "cascade-clear-drop": {
+  "frames": 30,
+  "size": 256,
+  "cols": 6,
+  "fps": 30,
+  "add": false,
+  "sheet": [
+   1536,
+   1280
+  ]
+ },
+ "bigwin-20x": {
+  "frames": 38,
+  "size": 288,
+  "cols": 8,
+  "fps": 24,
+  "add": true,
+  "sheet": [
+   2304,
+   1440
+  ]
+ },
+ "bigwin-50x": {
+  "frames": 38,
+  "size": 288,
+  "cols": 8,
+  "fps": 24,
+  "add": true,
+  "sheet": [
+   2304,
+   1440
+  ]
+ },
+ "bigwin-100x": {
+  "frames": 38,
+  "size": 288,
+  "cols": 8,
+  "fps": 24,
+  "add": true,
+  "sheet": [
+   2304,
+   1440
+  ]
+ }
+}

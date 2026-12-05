@@ -1,0 +1,23 @@
+Timeless Diamonds audio
+
+Casino Audio (1.1) by Kenney Vleugels, CC0 1.0
+https://kenney.nl/assets/casino-audio
+Reel roll: dice-shake-2.ogg
+Reel stop: chip-lay-2.ogg
+
+Music Jingles by Kenney Vleugels, CC0 1.0
+https://kenney.nl/assets/music-jingles
+Win: jingles_HIT04.ogg
+Celebration: jingles_HIT11.ogg
+
+Coffee House Bump by OatCog, CC0 1.0
+https://opengameart.org/content/coffee-house-bump
+Background music: little_cafe.wav
+
+Simple menu/background music loop by polosik, CC0 1.0
+https://opengameart.org/content/simple-menubackground-music-loop
+Free Spins music: simple_loop.ogg (encoded to stereo MP3).
+
+https://creativecommons.org/publicdomain/zero/1.0/
+Effects were encoded to mono MP3 and peak-limited. Music was encoded to
+stereo MP3 with short boundary fades.

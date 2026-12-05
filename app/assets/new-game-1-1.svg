@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Red seven</title>
+  <defs>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#ffddd1"/>
+      <stop offset=".42" stop-color="#f23b55"/>
+      <stop offset="1" stop-color="#8b1438"/>
+    </linearGradient>
+  </defs>
+<path d="M29 26h71l3 10C86 55 75 77 70 102H46c3-21 14-42 29-57H47l-5 9H27Z" fill="url(#face)" stroke="#361633" stroke-width="7" stroke-linejoin="round"/>
+<path d="M33 30h63l2 5C81 55 70 75 66 97H51c5-21 16-41 32-56H44l-5 9h-7Z" fill="none" stroke="#ffc27e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M39 34h38M66 80c4-11 8-20 14-29" fill="none" stroke="#fff2e8" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+</svg>

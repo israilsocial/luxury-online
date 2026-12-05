@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Dice</title>
+  <defs>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#fff6d4"/>
+      <stop offset=".42" stop-color="#f3ca80"/>
+      <stop offset="1" stop-color="#b47738"/>
+    </linearGradient>
+  </defs>
+<g transform="rotate(-16 46 64)">
+ <rect x="17" y="39" width="53" height="48" rx="8" fill="url(#face)" stroke="#392841" stroke-width="5"/>
+ <path d="M25 46h35" stroke="#fffceb" stroke-width="2.5" stroke-linecap="round"/>
+ <g fill="#462c56"><circle cx="31" cy="52" r="3.5"/><circle cx="56" cy="74" r="3.5"/><circle cx="44" cy="63" r="3.5"/></g>
+</g>
+<g transform="rotate(14 82 73)">
+ <rect x="57" y="48" width="53" height="48" rx="8" fill="url(#face)" stroke="#392841" stroke-width="5"/>
+ <path d="M65 55h35" stroke="#fffceb" stroke-width="2.5" stroke-linecap="round"/>
+ <g fill="#462c56"><circle cx="71" cy="62" r="3.5"/><circle cx="96" cy="62" r="3.5"/><circle cx="71" cy="83" r="3.5"/><circle cx="96" cy="83" r="3.5"/><circle cx="84" cy="73" r="3.5"/></g>
+</g>
+</svg>
