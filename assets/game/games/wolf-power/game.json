@@ -1,0 +1,22 @@
+{
+  "cols": 5,
+  "rows": 3,
+  "rule": "wild",
+  "names": [
+    "Paw",
+    "Pine",
+    "Moon",
+    "Raven",
+    "Wolf",
+    "Wild Star"
+  ],
+  "pays": [
+    2,
+    3,
+    4,
+    6,
+    9,
+    13
+  ],
+  "instructions": "Match five across a row. Wild Stars substitute for a symbol on that row. A row of five Wild Stars pays on its own."
+}

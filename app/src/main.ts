@@ -813,7 +813,8 @@ function render(focus = false) {
       grid,
       gold: goldGrid,
       winners: wins.map(win => win.cells),
-      traces: wins.filter(win => win.trace !== false).map(win => win.cells),
+      // No strike line through winning cells. The cells light up instead.
+      traces: [],
       points: (finished || cascadePhase === 'win') && !paused && last.payout > 0
         ? (gameIndex === 0 ? winAmount(last.payout) : `+${n(last.payout)} points`) : '',
       celebration: finished && !paused ? celebration : undefined,

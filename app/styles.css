@@ -430,6 +430,8 @@ body[data-view="game"]:has(.game-timeless) #screen > .back {
   min-height: 44px;
   margin: 0;
 }
+/* The native shell makes the masthead sticky at z-index 3. Keep the Lobby link above it so it takes taps. */
+.native-shell body[data-view="game"]:has(.game-timeless) #screen > .back { z-index: 4; }
 .game-timeless { --spin-size: 78px; padding: 6px 5px 2px; background: linear-gradient(#7a216d, #32104d 60%, #160823); }
 .game-timeless .game-title { grid-template-columns: clamp(54px, 19vw, 72px) minmax(0, 1fr) clamp(54px, 19vw, 72px); gap: 4px; margin: 0 0 2px; }
 .game-timeless .game-title h1 { display: grid; justify-items: center; }

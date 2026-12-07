@@ -23,14 +23,14 @@ const baseWeights = [24, 21, 17, 12, 7, 3, 6, 5, 3, 2] as const;
 const lineWeights = [34, 26, 15, 8, 4, 2, 5, 3, 2, 1] as const;
 const heavyWeights = [38, 27, 14, 7, 3, 2, 4, 2, 2, 1] as const;
 export const tuning: Tuning[] = [
-  { scale: 0.64, scatter: 0.0607, weights: heavyWeights },
-  { scale: 0.3198, scatter: 0.0627, weights: lineWeights },
-  { scale: 0.1346, scatter: 0.0615, weights: heavyWeights },
-  { scale: 0.3562, scatter: 0.0351, weights: baseWeights },
-  { scale: 0.1628, scatter: 0.0357, weights: baseWeights },
-  { scale: 0.0723, scatter: 0.0355, weights: baseWeights },
-  { scale: 0.566, scatter: 0.0353, weights: lineWeights },
-  { scale: 0.6398, scatter: 0.0354, weights: baseWeights },
+  { scale: 0.7604, scatter: 0.0607, weights: heavyWeights },
+  { scale: 0.4012, scatter: 0.0627, weights: lineWeights },
+  { scale: 0.1656, scatter: 0.0615, weights: heavyWeights },
+  { scale: 0.4635, scatter: 0.0351, weights: baseWeights },
+  { scale: 0.2286, scatter: 0.0357, weights: baseWeights },
+  { scale: 0.1054, scatter: 0.0355, weights: baseWeights },
+  { scale: 0.675, scatter: 0.0353, weights: lineWeights },
+  { scale: 0.7539, scatter: 0.0354, weights: baseWeights },
 ];
 const tuningOf = (theme: Theme) => tuning[Math.max(0, themes.indexOf(theme))];
 

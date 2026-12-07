@@ -43,12 +43,12 @@ test('cascades drop survivors, pay refills at increasing multipliers, and bound 
   assert.equal(capped.steps.length, maxCascadeDrops);
   assert.deepEqual(capped.steps.map(step => step.result.wins[0].multiplier), [1, 2, 3]);
   assert.equal(capped.outcome.wins[0].multiplier, 4);
-  assert.equal(capped.outcome.payout, 320);
+  assert.equal(capped.outcome.payout, 400);
 });
 
 test('scores only complete rows, columns and diagonals and stacks payouts', () => {
   const result = score([5, 0, 5, 1, 5, 1, 5, 0, 5], 25, 2);
-  assert.equal(result.payout, 720);
+  assert.equal(result.payout, 900);
   assert.deepEqual(result.wins.map(win => win.cells), [[0, 4, 8], [6, 4, 2]]);
   assert.deepEqual(result.wins.map(win => win.multiplier), [2, 2]);
   assert.equal(score([0, 1, 2, 1, 2, 0, 1, 0, 2], 10).payout, 0);
@@ -75,7 +75,7 @@ test('multiplier boundaries and left column payouts', () => {
   for (const { value } of multiplierOdds) {
     const result = score([0, 1, 2, 0, 2, 1, 0, 1, 2], 100, value);
     assert.deepEqual(result.wins.map(win => win.name), ['Left column']);
-    assert.equal(result.payout, 40 * value);
+    assert.equal(result.payout, 50 * value);
   }
 });
 

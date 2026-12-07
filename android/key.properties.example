@@ -1,0 +1,6 @@
+# Copy to android/key.properties and fill it in locally. Keep the real file private.
+# Use an absolute Windows path with forward slashes, outside this checkout.
+storeFile=F:/private/luxury-online-upload.jks
+keyAlias=luxury-online-upload
+storePassword=
+keyPassword=

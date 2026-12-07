@@ -81,12 +81,12 @@ test('Pixi preserves the settled round through WebGL loss and recovery', async (
   const controlTop = () => controls.evaluate(node => node.getBoundingClientRect().top + window.scrollY);
   const idleTop = await controlTop();
   await spin.click();
-  await expect(page.locator('#result')).toContainText('+8,064 points');
+  await expect(page.locator('#result')).toContainText('+10,080 points');
   await expect(cabinet).toHaveAttribute('data-celebration', 'big-win');
   await expect(page.locator('#result')).toContainText('Super Mega Win');
   expect(await controlTop()).toBeCloseTo(idleTop, 1);
   await expect(page.locator('#result li')).toHaveCount(0);
-  await expect(page.locator('.win-total')).toHaveText('+8,064 points');
+  await expect(page.locator('.win-total')).toHaveText('+10,080 points');
   await expect(cabinet).toHaveAttribute('data-renderer', 'pixi-webgl');
   const restoreWebGL = await cabinet.locator('canvas').evaluateHandle(canvas => {
     const target = canvas as HTMLCanvasElement;
@@ -98,11 +98,11 @@ test('Pixi preserves the settled round through WebGL loss and recovery', async (
   await expect(cabinet).toHaveAttribute('data-renderer', 'canvas2d');
   await expect(cabinet.locator('canvas')).toHaveCount(1);
   await expect(spin).toBeEnabled();
-  await expect(page.locator('#result')).toContainText('+8,064 points');
+  await expect(page.locator('#result')).toContainText('+10,080 points');
   await restoreWebGL.evaluate(restore => restore());
   await expect(cabinet).toHaveAttribute('data-renderer', 'pixi-webgl');
-  await expect(page.locator('#game-balance')).toHaveText('9,054');
-  await expect(page.locator('#result')).toContainText('+8,064 points');
+  await expect(page.locator('#game-balance')).toHaveText('10,000');
+  await expect(page.locator('#result')).toContainText('+10,080 points');
   await restoreWebGL.dispose();
 });
 
@@ -137,7 +137,7 @@ test('Ember accents follow real wins and respect reduced motion', async ({ page 
   await spin.click();
   await page.waitForFunction(() => document.querySelector('.game')?.getAttribute('data-phase') === 'cascade-win', undefined, { polling: 'raf' });
   await expect(cabinet.locator('canvas')).toHaveAttribute('data-ember', 'active');
-  await expect(page.locator('#result')).toContainText('+320 points');
+  await expect(page.locator('#result')).toContainText('+400 points');
 
   await page.evaluate(() => {
     const loss = [.1, .4, .6, .4, .6, .1, .4, .1, .6, .5];
@@ -151,7 +151,7 @@ test('Ember accents follow real wins and respect reduced motion', async ({ page 
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.evaluate(() => { Math.random = () => .1; });
   await spin.click();
-  await expect(page.locator('#result')).toContainText('+320 points');
+  await expect(page.locator('#result')).toContainText('+400 points');
   await expect(cabinet.locator('canvas')).not.toHaveAttribute('data-ember');
 });
 
@@ -176,7 +176,7 @@ test('guest flow, deterministic payout, pause, leaderboard, settings, and deleti
     (button as HTMLElement).click();
   });
   await expect(page.getByRole('button', { name: 'Spin', exact: true })).toBeDisabled();
-  await expect(page.locator('#result')).toContainText('+20,160 points');
+  await expect(page.locator('#result')).toContainText('+25,200 points');
   expect(await controlTop()).toBeCloseTo(idleTop, 1);
   await expect(page.locator('#result li')).toHaveCount(0);
   await expect(page.locator('.winning')).toHaveCount(9);
@@ -196,7 +196,7 @@ test('guest flow, deterministic payout, pause, leaderboard, settings, and deleti
   await expect(page.getByRole('heading', { name: 'Leaderboard', exact: true })).toBeVisible();
   await expect(page.locator('.rankings li')).toHaveCount(11);
   await expect(page.locator('.rankings li').first()).toContainText('125,000');
-  await expect(page.locator('.own-score')).toContainText('20,160');
+  await expect(page.locator('.own-score')).toContainText('25,200');
   await page.screenshot({ path: 'test-results/screens/leaderboard.png' });
   await page.getByRole('link', { name: 'Profile', exact: true }).click();
   await expect(page.locator('.stats div').filter({ hasText: 'Completed spins' })).toContainText('1');
@@ -350,10 +350,10 @@ test('every catalog detail opens its own playable game', async ({ page }) => {
   await expect(page.locator('.catalog-grid li')).toHaveCount(4);
   const titles = [
     // A constant roll fills the board with the first symbol and every refill, so each game pays four chained boards (1x to 4x).
-    ['Diamond Fortunator', 9, 'Spade', 384], ['Royal Fortunator', 9, 'Goblet', 384],
-    ['Charge the Clovers', 9, 'Seed', 420], ['4 Supercharged Clovers', 15, 'Berry', 427],
-    ['King of the Sky', 15, 'Feather', 24], ['Energy Coins', 15, 'Copper', 80],
-    ['Lightning Clovers', 15, 'Cloud', 456], ['Wolf Power', 15, 'Paw', 512],
+    ['Diamond Fortunator', 9, 'Spade', 456], ['Royal Fortunator', 9, 'Goblet', 480],
+    ['Charge the Clovers', 9, 'Seed', 518], ['4 Supercharged Clovers', 15, 'Berry', 556],
+    ['King of the Sky', 15, 'Feather', 34], ['Energy Coins', 15, 'Copper', 116],
+    ['Lightning Clovers', 15, 'Cloud', 544], ['Wolf Power', 15, 'Paw', 608],
   ] as const;
   for (const [index, [name, cells, firstSymbol, payout]] of titles.entries()) {
     await page.getByRole('link', { name: name + ' Available to play' }).click();
@@ -388,8 +388,8 @@ test('Ember plays the existing scored wins across the eight themed cabinets', as
     localStorage.setItem('luxury-online.guest.v1', JSON.stringify({ credits: 1000, sound: false, music: false }));
   });
   const games = [
-    [3, 3, 384], [3, 3, 384], [3, 3, 420], [5, 3, 427],
-    [5, 3, 24], [5, 3, 80], [3, 5, 456], [5, 3, 512],
+    [3, 3, 456], [3, 3, 480], [3, 3, 518], [5, 3, 556],
+    [5, 3, 34], [5, 3, 116], [3, 5, 544], [5, 3, 608],
   ];
   await page.goto('/?renderer=pixi#game-1');
   const cabinet = page.locator('.game');
@@ -565,8 +565,8 @@ test('Auto Spin stop limits settle one round and keep its coins and points', asy
     localStorage.setItem('luxury-online.guest.v1', JSON.stringify({ credits: 9900, sound: false }));
   });
   for (const [label, reason, winning, credits, points] of [
-    ['Single win', 'single-win', true, 10000, 8064],
-    ['Balance gain', 'balance gain', true, 10000, 8064],
+    ['Single win', 'single-win', true, 10000, 10080],
+    ['Balance gain', 'balance gain', true, 10000, 10080],
     ['Balance loss', 'balance loss', false, 9890, 0],
   ] as const) {
     await page.goto('/#game');
@@ -651,8 +651,8 @@ for (const renderer of ['pixi', 'canvas2d']) {
     await page.waitForFunction(() => document.querySelector('.game[data-phase^="cascade-"]'));
     await page.getByRole('button', { name: 'Stop Auto', exact: true }).click();
     await expect(cabinet).toHaveAttribute('data-phase', 'result');
-    await expect(page.locator('#result')).toContainText('+24 points');
-    await expect(page.locator('#game-balance')).toHaveText('1,014');
+    await expect(page.locator('#result')).toContainText('+30 points');
+    await expect(page.locator('#game-balance')).toHaveText('1,020');
     await expect(spin).toBeEnabled();
     const phases = (await snapshots.jsonValue()).filter((state, index, states) => state.phase !== states[index - 1]?.phase);
     expect(phases.map(state => state.phase)).toEqual([
@@ -669,7 +669,7 @@ for (const renderer of ['pixi', 'canvas2d']) {
     await snapshots.dispose();
     await page.reload();
     expect(await page.evaluate(() => JSON.parse(localStorage.getItem('luxury-online.guest.v1')!)))
-      .toMatchObject({ credits: 1014, spins: 1, points: 24 });
+      .toMatchObject({ credits: 1020, spins: 1, points: 30 });
   });
 }
 
@@ -701,7 +701,7 @@ for (const renderer of ['pixi', 'canvas2d']) {
     await expect(game.locator('.prism-status')).toContainText('Mini Bonus · 100 coins');
     await expect(game).toHaveAttribute('data-celebration', 'scatter');
     await expect(game.locator('.prism-status')).toContainText('Prism Bonus · 5 free spins left');
-    await expect(game.locator('#game-balance')).toHaveText('104');
+    await expect(game.locator('#game-balance')).toHaveText('105');
     const intro = page.getByRole('dialog', { name: '5 Free Spins' });
     await expect(intro).toBeVisible();
     await intro.getByRole('button', { name: 'Start free spins' }).click();
@@ -727,9 +727,9 @@ for (const renderer of ['pixi', 'canvas2d']) {
       else await expect(game.locator('.prism-status')).toHaveCount(0);
     }
     await expect(page.getByRole('button', { name: 'Spin', exact: true })).toBeEnabled();
-    await expect(game.locator('#game-balance')).toHaveText('104');
+    await expect(game.locator('#game-balance')).toHaveText('105');
     const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('luxury-online.guest.v1')!));
-    expect(saved).toMatchObject({ credits: 104, spins: 6, points: 104 });
+    expect(saved).toMatchObject({ credits: 105, spins: 6, points: 105 });
     expect(saved.prismBonus).toBeUndefined();
     await page.getByRole('link', { name: 'Paytable' }).click();
     await page.getByRole('link', { name: 'Spin History' }).click();
@@ -737,7 +737,7 @@ for (const renderer of ['pixi', 'canvas2d']) {
     await expect(entries).toHaveCount(6);
     await expect(entries.first()).toContainText('Free Spin');
     await expect(entries.last()).toContainText('Paid Spin · Mini Bonus');
-    await expect(entries.last()).toContainText('104 points');
+    await expect(entries.last()).toContainText('105 points');
     if (renderer === 'pixi') await page.screenshot({ path: 'test-results/screens/timeless-spin-history.png' });
   });
 }
@@ -776,13 +776,13 @@ test('Timeless Diamonds paytable reflects the current bet and illustrates all ca
   await expect(cards.getByRole('listitem')).toHaveCount(10);
   await expect(cards.getByText('Jewelled A')).toBeVisible();
   await page.getByLabel('Multiplier').selectOption('2');
-  await expect(diamond).toHaveText(/Diamond\s*144 coins/);
+  await expect(diamond).toHaveText(/Diamond\s*180 coins/);
   await page.getByLabel('Multiplier').selectOption('1');
-  await expect(diamond).toHaveText(/Diamond\s*72 coins/);
+  await expect(diamond).toHaveText(/Diamond\s*90 coins/);
   await page.getByRole('link', { name: 'Timeless Diamonds', exact: true }).click();
   await page.getByRole('button', { name: 'Bet 25 coins' }).click();
   await page.getByRole('link', { name: 'Paytable', exact: true }).click();
-  await expect(diamond).toHaveText(/Diamond\s*180 coins/);
+  await expect(diamond).toHaveText(/Diamond\s*225 coins/);
   const guide = page.getByRole('region', { name: 'How cascades work' });
   await expect(guide.getByRole('heading', { level: 3 })).toHaveText(['Match', 'Clear', 'Refill']);
   await expect(guide.locator('.cascade-empty')).toHaveCount(3);
@@ -811,11 +811,11 @@ test('a vertical win credits the wallet and saves leaderboard points', async ({ 
   await expect(page.locator('.reel.winning[data-column="0"]')).toHaveCount(3);
   await expect(page.locator('.reel.winning')).toHaveCount(3);
   await expect(page.locator('.game')).toHaveAttribute('data-phase', 'result');
-  await expect(page.locator('#result')).toContainText('+16 points');
-  await expect(page.locator('#game-balance')).toHaveText('1,006');
+  await expect(page.locator('#result')).toContainText('+20 points');
+  await expect(page.locator('#game-balance')).toHaveText('1,010');
   await page.getByRole('link', { name: 'Leaderboard' }).click();
   await page.reload();
-  await expect(page.locator('.rankings-you strong')).toHaveText('16');
+  await expect(page.locator('.rankings-you strong')).toHaveText('20');
 });
 
 test('a gold frame in a win banks its multiplier, turns Wild and multiplies the spin win', async ({ page }) => {
@@ -863,11 +863,11 @@ test('Fast Spin changes only timing and keeps the Prism bonus badges fixed', asy
   await spin.click();
   await expect(ranks()).toHaveText(['×1000', '×50', '×100', '×10']);
   await page.clock.runFor(620);
-  await expect(page.locator('.win-total')).toHaveAttribute('data-amount', '16');
+  await expect(page.locator('.win-total')).toHaveAttribute('data-amount', '20');
   await page.clock.runFor(450);
   await expect(ranks()).toHaveText(['×1000', '×50', '×100', '×10']);
   await page.clock.runFor(600);
-  await expect(page.locator('#game-balance')).toHaveText('1,006');
+  await expect(page.locator('#game-balance')).toHaveText('1,010');
   await page.reload();
   await expect(fast).toHaveAttribute('aria-pressed', 'true');
   await expect(ranks()).toHaveText(['×1000', '×50', '×100', '×10']);
@@ -911,7 +911,7 @@ test('every catalog game also pays a lone horizontal row and a lone vertical col
     await expect(page.locator('.reel.winning')).toHaveCount(3);
     for (const cell of cells) await expect(page.locator('.reel').nth(cell)).toHaveClass(/winning/);
     await expect(page.locator('.game')).toHaveAttribute('data-phase', 'result', { timeout: 15000 });
-    await expect(page.locator('#result')).toContainText('+5 coins');
+    await expect(page.locator('#result')).toContainText('+6 coins');
   };
   await page.goto('/#game-2');
   await expect(page.getByRole('heading', { name: 'Royal Fortunator', exact: true })).toBeVisible();

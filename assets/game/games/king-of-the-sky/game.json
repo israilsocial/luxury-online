@@ -1,0 +1,22 @@
+{
+  "cols": 5,
+  "rows": 3,
+  "rule": "ways",
+  "names": [
+    "Feather",
+    "Egg",
+    "Peak",
+    "Falcon",
+    "Owl",
+    "Sky Crest"
+  ],
+  "pays": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9
+  ],
+  "instructions": "Match a symbol on at least three consecutive reels starting at the left. Each additional reel increases the payout. Each symbol pays once per round."
+}

@@ -1,0 +1,22 @@
+{
+  "cols": 3,
+  "rows": 3,
+  "rule": "corners",
+  "names": [
+    "Seed",
+    "Sprout",
+    "Leaf",
+    "Bloom",
+    "Dewdrop",
+    "Sunflower"
+  ],
+  "pays": [
+    9,
+    12,
+    16,
+    22,
+    30,
+    45
+  ],
+  "instructions": "Match the same symbol in all four corners. Other positions do not affect the result."
+}

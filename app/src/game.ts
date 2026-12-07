@@ -70,7 +70,7 @@ export function deal(random = Math.random, includePrisms = false): number[] {
 
 // Scales every line payout. 1 would pay about 157% over the whole game (lines, cascades, Prism awards, free spins);
 // 0.56 brings that to about 95%. The Prism tier awards are multiples of the bet and are not scaled.
-export const payScale = 0.32;
+export const payScale = 0.4;
 
 export function linePayout(symbolId: number, bet: number, multiplier = 1) {
   return Math.round(timelessSymbols[symbolId].pays * bet * multiplier * payScale / lines.length);
@@ -104,7 +104,7 @@ export type CascadeFall = { id: number; column: number; from: number; to: number
 export const wildId = 11;
 export const goldValues = [2, 3, 5, 10, 25, 100] as const;
 const goldWeights = [50, 28, 14, 6, 1.8, .2];
-export const goldChance = .022;
+export const goldChance = .012;
 export type RandomSource = () => number;
 
 // The gold layer has its own random source so it never disturbs the symbol rolls. Tests may set `__goldRandom`.

@@ -1,0 +1,22 @@
+{
+  "cols": 5,
+  "rows": 3,
+  "rule": "clusters",
+  "names": [
+    "Berry",
+    "Pear",
+    "Peach",
+    "Fig",
+    "Starfruit",
+    "Crystal Bloom"
+  ],
+  "pays": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    12
+  ],
+  "instructions": "Four or more identical symbols touching by edges score as a cluster. Each symbol beyond four adds another share of the bet."
+}

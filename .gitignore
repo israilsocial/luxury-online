@@ -6,3 +6,9 @@ local.properties
 *.keystore
 *.jks
 *.pem
+
+build/
+.gradle/
+.cxx/
+*.apk
+.kotlin/

@@ -1,0 +1,22 @@
+{
+  "cols": 3,
+  "rows": 3,
+  "rule": "diagonals",
+  "names": [
+    "Goblet",
+    "Ruby",
+    "Scepter",
+    "Crown",
+    "Lion Seal",
+    "Sunstone"
+  ],
+  "pays": [
+    3,
+    4,
+    6,
+    8,
+    11,
+    16
+  ],
+  "instructions": "Match all three symbols on either diagonal. The center belongs to both lines."
+}

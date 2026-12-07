@@ -1,0 +1,22 @@
+{
+  "cols": 5,
+  "rows": 3,
+  "rule": "scatter",
+  "names": [
+    "Copper",
+    "Silver",
+    "Gold",
+    "Coil",
+    "Rotor",
+    "Dynamo"
+  ],
+  "pays": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    10
+  ],
+  "instructions": "Find five or more of the same symbol anywhere on the board. Each symbol beyond five adds another share of the bet."
+}

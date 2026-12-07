@@ -1,0 +1,98 @@
+{
+  "banner": {
+    "banner_image": "assets/featured-game-poster.png",
+    "banner_url": "games/timeless-diamonds/index.html",
+    "game_name": "Timeless Diamonds"
+  },
+  "featured_games": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "recommended_games": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    1
+  ],
+  "all_games": [
+    {
+      "game_id": 1,
+      "name": "Timeless Diamonds",
+      "url": "games/timeless-diamonds/index.html",
+      "icon": "assets/catalog-0.webp",
+      "game_data": "games/timeless-diamonds/game.json",
+      "description": "Play a retro-inspired 3×3 game with colorful fruit, sparkling diamonds and eight paylines. Match three identical symbols across a row, column or diagonal. Winning spins apply a 1×–5× multiplier and earn leaderboard points. All credits are virtual."
+    },
+    {
+      "game_id": 2,
+      "name": "Diamond Fortunator",
+      "url": "games/diamond-fortunator/index.html",
+      "icon": "assets/catalog-1.webp",
+      "game_data": "games/diamond-fortunator/game.json",
+      "description": "Match all three symbols in any column. Each matching column pays separately."
+    },
+    {
+      "game_id": 3,
+      "name": "Royal Fortunator",
+      "url": "games/royal-fortunator/index.html",
+      "icon": "assets/catalog-2.webp",
+      "game_data": "games/royal-fortunator/game.json",
+      "description": "Match all three symbols on either diagonal. The center belongs to both lines."
+    },
+    {
+      "game_id": 4,
+      "name": "Charge the Clovers",
+      "url": "games/charge-the-clovers/index.html",
+      "icon": "assets/catalog-3.webp",
+      "game_data": "games/charge-the-clovers/game.json",
+      "description": "Match the same symbol in all four corners. Other positions do not affect the result."
+    },
+    {
+      "game_id": 5,
+      "name": "4 Supercharged Clovers",
+      "url": "games/supercharged-clovers/index.html",
+      "icon": "assets/catalog-4.webp",
+      "game_data": "games/supercharged-clovers/game.json",
+      "description": "Four or more identical symbols touching by edges score as a cluster. Each symbol beyond four adds another share of the bet."
+    },
+    {
+      "game_id": 6,
+      "name": "King of the Sky",
+      "url": "games/king-of-the-sky/index.html",
+      "icon": "assets/catalog-5.webp",
+      "game_data": "games/king-of-the-sky/game.json",
+      "description": "Match a symbol on at least three consecutive reels starting at the left. Each additional reel increases the payout. Each symbol pays once per round."
+    },
+    {
+      "game_id": 7,
+      "name": "Energy Coins",
+      "url": "games/energy-coins/index.html",
+      "icon": "assets/catalog-6.webp",
+      "game_data": "games/energy-coins/game.json",
+      "description": "Find five or more of the same symbol anywhere on the board. Each symbol beyond five adds another share of the bet."
+    },
+    {
+      "game_id": 8,
+      "name": "Lightning Clovers",
+      "url": "games/lightning-clovers/index.html",
+      "icon": "assets/catalog-7.webp",
+      "game_data": "games/lightning-clovers/game.json",
+      "description": "Match three identical symbols across any row. Each matching row pays separately."
+    },
+    {
+      "game_id": 9,
+      "name": "Wolf Power",
+      "url": "games/wolf-power/index.html",
+      "icon": "assets/catalog-8.webp",
+      "game_data": "games/wolf-power/game.json",
+      "description": "Match five across a row. Wild Stars substitute for a symbol on that row. A row of five Wild Stars pays on its own."
+    }
+  ]
+}
